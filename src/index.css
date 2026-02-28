@@ -1,0 +1,9 @@
+/* Keep this minimal so Bootstrap controls the UI */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}

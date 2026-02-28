@@ -1,0 +1,4 @@
+/* Keep minimal to avoid overriding Bootstrap styles */
+#root {
+  width: 100%;
+}
